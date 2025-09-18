@@ -1,0 +1,77 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "src": "./img/product-chain-1.png",
+      "title": "Front-End",
+      "description": "I craft responsive, user-friendly web interfaces using React, HTML, CSS, and JavaScript, </br> bringing design mockups to life for projects like MyPocketDoctor and SkillBridge."
+    },
+    {
+      "id": "2",
+      "src": "./img/tag-1.png",
+      "title": "Back-End",
+      "description": "I build reliable server-side applications with Node.js, Flask, and MongoDB, </br> handling appointment systems, authentication, and database management efficiently."
+    },
+    {
+      "id": "3",
+      "src": "./img/feather-pen-2.png",
+      "title": "UI & UX Design",
+      "description": "I design intuitive, clean, and mobile-first interfaces in Figma, focusing on user experience for apps like DigitalSifarish and KrishiSetu, ensuring simplicity and accessibility."
+    },
+    {
+      "id": "4",
+      "src": "./img/feather-pen-1.png",
+      "title": "AI & Data Projects",
+      "description": "I develop AI-driven solutions using Python, NLP, ML models, and Spark SQL, such as Resume Analyzer and Fraud Detection systems, integrating data handling and analytics."
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "1",
+      "src": "./img/digital shiparsih.png",
+      "title": "DigitalSifarish",
+      "description": "A bilingual AI letter generator (Nepali/English) that drafts professional formal letters. Developed using Flask, OpenAI API, and PDFKit with i18n support..",
+      "link": "https://github.com/Shubham-0102/DigitalSifarish"
+    },
+    {
+      "id": "2",
+      "src": "./img/doctorr.png",
+      "title": "MyPocketDoctor",
+      "description": "An AI-powered healthcare platform with appointment booking, chat interface, and doctor availability system. Built with Flask, SQLite, React, and JavaScript.",
+      "link": "https://github.com/Shubham-0102/MyPocketdoctor"
+    },
+    {
+      "id": "3",
+      "src": "./img/hospital-management-system.png",
+      "title": "Hospital Queue Management System",
+      "description": "A priority-based patient queue simulator built in Python for Data Structures & Algorithms. Focused on optimizing time and space complexity with dynamic datasets.",
+      "link": "https://github.com/Shubham-0102/Hospital-Queue-Management-System"
+    }
+  ],
+  "testimonial": [
+    {
+      "id": "1",
+      "count": "5",
+      "src": "./img/avatar-image.png",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
+      "author_name": "Dianne Russel",
+      "author_designation": "Starbucks"
+    },
+    {
+      "id": "2",
+      "count": "5",
+      "src": "./img/avatar-image-1.png",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
+      "author_name": "Kristin Watson",
+      "author_designation": "Louis Vuitton"
+    },
+    {
+      "id": "3",
+      "count": "5",
+      "src": "./img/avatar-image-2.png",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
+      "author_name": "Kathryn Murphy",
+      "author_designation": "McDonald's"
+    }
+  ]
+}
